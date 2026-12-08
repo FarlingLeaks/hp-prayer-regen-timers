@@ -7,8 +7,9 @@ Tick countdowns for your hitpoints and prayer regeneration.
 *Hitpoints regen timer (in ticks) placed on the hitpoints orb with Transparent Infobox.*
 
 ## Hitpoints Regen Timer
-- Counts down to your next hitpoint: 100 ticks, or 50 ticks with Rapid Heal.
+- Counts down to your next hitpoint: 100 ticks, or 50 ticks with Rapid Heal, the Hitpoints cape or the max cape. The regen bracelet is supported too.
 - Toggling Rapid Heal resets the timer (same timing as RuneLite's Regeneration Meter).
+- Stays in sync: it corrects itself every time it sees your hitpoints regenerate (also on ticks where you take damage), and counts the ticks the client skips while loading (for example between Theatre of Blood rooms), freezing or lagging. A single unexpected heal can't throw it off.
 - When overhealed it counts down to the next 1 HP decay instead, in a separate color. Useful for flicking Rapid Heal to keep overheal.
 - Can keep showing at full HP (on by default).
 - Optional: only show the timer while Rapid Heal is active.
